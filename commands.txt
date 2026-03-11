@@ -1,0 +1,10 @@
+source venv/bin/activate -> To setup the environment
+python -m venv .venv -> To set upt the environment
+
+Alembic Migration
+alembic stamp head -> For telling that the table is upto date and the alembic changes can take place
+alembic upgrade head -> If there any pending migration the it will complete all of them first
+alembic revision --autogenerate -m
+
+SendGrid Token -> USAVQKY2R3US57WYXJGZTLNW
+
